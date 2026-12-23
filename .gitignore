@@ -1,0 +1,31 @@
+# Unreal: lo que se regenera solo
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/Build/*/**
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vs/
+.idea/
+
+# Python y descargas intermedias
+**/__pycache__/
+*.pyc
+
+# Secretos
+.env
+.env.*
+
+# Pesados: se publican como ZIP en GitHub Releases (herramientas/empaquetar.py)
+/MyProject/Content/
+/MyProject/SourceArt/
+
+# Material de trabajo local, no publicable
+/refVista.png
+/imagenes/

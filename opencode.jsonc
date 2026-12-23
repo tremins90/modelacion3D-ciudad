@@ -1,0 +1,17 @@
+{
+  // OpenCode: conexión con Unreal y permisos prudentes para empezar
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "unreal-mcp": { "type": "remote", "url": "http://127.0.0.1:8000/mcp", "oauth": false }
+    }
+  },
+  "permissions": [
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "read", "resource": "*.env", "effect": "deny" },
+    { "action": "edit", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "unreal-mcp_*", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "git push *", "effect": "deny" }
+  ]
+}
